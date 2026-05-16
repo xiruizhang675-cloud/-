@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+*.pyo
+gongfang_data.db
+.DS_Store
